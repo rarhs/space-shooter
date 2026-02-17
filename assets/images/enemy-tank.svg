@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 104 76">
+  <defs>
+    <linearGradient id="tank" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9edfff"/>
+      <stop offset="100%" stop-color="#3c91c1"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="12" width="88" height="52" rx="12" fill="url(#tank)" stroke="#15405b" stroke-width="4"/>
+  <rect x="26" y="2" width="52" height="18" rx="8" fill="#c9efff" stroke="#15405b" stroke-width="4"/>
+  <circle cx="34" cy="38" r="8" fill="#e9fcff"/>
+  <circle cx="70" cy="38" r="8" fill="#e9fcff"/>
+</svg>

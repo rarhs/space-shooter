@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Shooter 101</title>
+  <link rel="icon" href="assets/images/player.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <header class="title-block">
+      <h1>Space Shooter 101</h1>
+      <p>Learn game programming fundamentals with a playable shooter.</p>
+    </header>
+
+    <section class="controls" aria-label="Keyboard controls">
+      <span><kbd>W</kbd>/<kbd>A</kbd>/<kbd>S</kbd>/<kbd>D</kbd> or arrows Move</span>
+      <span><kbd>Space</kbd> Shoot</span>
+      <span><kbd>P</kbd>/<kbd>B</kbd> Pause</span>
+      <span><kbd>M</kbd> Mute</span>
+      <span><kbd>R</kbd> Restart</span>
+      <span><kbd>F</kbd> Fullscreen</span>
+      <span>Shop: <kbd>1</kbd>/<kbd>2</kbd>/<kbd>3</kbd> Buy, <kbd>Enter</kbd> Continue</span>
+    </section>
+
+    <button id="start-btn" type="button">Start Mission</button>
+    <canvas id="game" width="960" height="540" aria-label="Space shooter game canvas"></canvas>
+    <p id="status" class="status">Loading...</p>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#081226"/>
+      <stop offset="100%" stop-color="#163764"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <g fill="#d8e9ff" opacity="0.75">
+    <circle cx="76" cy="90" r="2"/>
+    <circle cx="160" cy="50" r="1.5"/>
+    <circle cx="244" cy="118" r="2.2"/>
+    <circle cx="348" cy="72" r="1.7"/>
+    <circle cx="452" cy="132" r="2.1"/>
+    <circle cx="561" cy="64" r="1.4"/>
+    <circle cx="670" cy="120" r="2.3"/>
+    <circle cx="778" cy="80" r="1.6"/>
+    <circle cx="886" cy="112" r="2.1"/>
+    <circle cx="926" cy="54" r="1.6"/>
+    <circle cx="96" cy="220" r="1.8"/>
+    <circle cx="228" cy="278" r="2.2"/>
+    <circle cx="370" cy="210" r="1.5"/>
+    <circle cx="530" cy="258" r="2.0"/>
+    <circle cx="690" cy="222" r="1.7"/>
+    <circle cx="850" cy="276" r="2.3"/>
+    <circle cx="136" cy="400" r="2.2"/>
+    <circle cx="294" cy="352" r="1.4"/>
+    <circle cx="462" cy="430" r="2.1"/>
+    <circle cx="628" cy="384" r="1.6"/>
+    <circle cx="792" cy="448" r="2.0"/>
+    <circle cx="922" cy="392" r="1.5"/>
+  </g>
+</svg>
